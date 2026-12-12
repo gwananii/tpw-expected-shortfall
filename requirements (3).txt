@@ -1,0 +1,21 @@
+# Python packages for the replication package of
+# "Threshold-Averaged Expected Shortfall Under Weak Identification" (v1.0.0).
+# Install with:  pip install -r requirements.txt
+#
+# Pinned to the versions of the reported run (Python 3.13.16; software_versions.txt in
+# r_results_and_versions.zip). The revision run (Steps 15-16) used Python 3.13.18 with the
+# same package versions. TPW_replication.py also installs missing packages itself.
+numpy==2.4.6
+scipy==1.16.3
+pandas==2.2.3
+matplotlib==3.10.0
+joblib==1.6.0
+yfinance==0.2.66
+rdata==1.1.0
+ipython
+notebook   # Jupyter, to run TPW_replication.ipynb
+
+# R is optional. The stored R results of the reported run are embedded in TPW_replication.py.
+# To rerun the R jobs: R 4.6.1 with threshr 1.0.8, eva 0.2.7 and mev 2.2
+# (revdbayes 1.5.7 and rust 1.4.4 are installed with threshr):
+#   Rscript -e 'install.packages(c("threshr", "eva", "mev"))'
